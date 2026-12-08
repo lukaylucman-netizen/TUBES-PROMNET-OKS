@@ -1,5 +1,8 @@
 {
-  "cleanUrls": true,
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": false,
   "rewrites": [
     {
       "source": "/",
@@ -10,7 +13,7 @@
       "destination": "/portal-pengguna/assets/:path*"
     },
     {
-      "source": "/login",
+      "source": "/login.html",
       "destination": "/portal-pengguna/login.html"
     },
     {
